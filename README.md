@@ -8,34 +8,40 @@
 ## 🚜 Proyectos Industriales Desarrollados (Vistas Anonimizadas)
 
 ### 1. Tanque Estercolero
-* **Alcance técnico:** Diseño estructural de chasis y cisterna, distribución de cargas, desarrollo de chapa metálica (*Sheet Metal*), piezas soldadas (*Weldments*) e integración de sistema hidráulico de carga/descarga.
+* **Alcance técnico:** Diseño estructural de chasis y cisterna de tres ejes, distribución de cargas, desarrollo de chapa metálica (*Sheet Metal*), piezas soldadas (*Weldments*) e integración de sistema hidráulico de carga/descarga.
 * **Herramientas:** SolidWorks / AutoCAD.
 
-![Tanque Estercolero](tanque-estercolero.png)
+| Vista Isométrica Trasera | Vista Isométrica Frontal |
+| :---: | :---: |
+| ![Tanque Estercolero 1](tanque-estercolero%201.png) | ![Tanque Estercolero 2](tanque-estercolero%202.png) |
 
 ---
 
-### 2. Agitador de Laguna
-* **Alcance técnico:** Desarrollo de estructura articulada de largo alcance, cálculo de resistencia y rigidez estructural, sistema de accionamiento y mecanismos de posicionamiento hidráulico.
+### 2. Esparcidora de Estiércol
+* **Alcance técnico:** Desarrollo integral de caja de carga en chapa plegada, chasis tándem, sistema de acarreador, grupo esparcidor trasero (difuminado por confidencialidad), transmisiones y ruteo hidráulico.
 * **Herramientas:** SolidWorks / AutoCAD.
 
-![Agitador de Laguna](agitador-laguna.png)
+| Vista Lateral / Frontal | Vista Trasera / Descarga |
+| :---: | :---: |
+| ![Esparcidora de Estiércol 1](esparcidora-estiercol%201.png) | ![Esparcidora de Estiércol 2](esparcidora-estiercol%202.png) |
 
 ---
 
 ### 3. Mezcladora de Compost
-* **Alcance técnico:** Diseño de batea y bastidor portante, conjuntos de transmisión mecánica, elementos de desgaste y planimetría completa de fabricación y montaje.
+* **Alcance técnico:** Diseño de túnel/batea y bastidor portante de tiro, conjunto motriz y transmisión mecánica, rotor de mezclado y planimetría completa de fabricación y montaje.
 * **Herramientas:** SolidWorks / AutoCAD.
 
-![Mezcladora de Compost](mezcladora-compost.png)
+| Vista Frontal | Vista Posterior | Vista de Trabajo |
+| :---: | :---: | :---: |
+| ![Mezcladora de Compost 1](mezcladora-compost%201.png) | ![Mezcladora de Compost 2](mezcladora-compost%202.png) | ![Mezcladora de Compost 3](mezcladora-compost%203.png) |
 
 ---
 
-### 4. Esparcidora de Estiércol
-* **Alcance técnico:** Desarrollo integral de caja de carga en chapa plegada, sistema de acarreador, grupo esparcidor trasero, transmisiones y ruteo hidráulico.
+### 4. Agitador de Laguna
+* **Alcance técnico:** Desarrollo de estructura articulada de largo alcance, cálculo de resistencia y rigidez estructural, tren rodante de transporte y mecanismos de posicionamiento hidráulico.
 * **Herramientas:** SolidWorks / AutoCAD.
 
-![Esparcidora de Estiércol](esparcidora-estiercol.png)
+![Agitador de Laguna](agitador-laguna.png)
 
 ---
 
@@ -43,7 +49,7 @@
 * **Alcance técnico:** Diseño de chasis estructural liviano de alta resistencia, conjuntos mecánicos de corte y recolección, punteras en chapa estampada/plegada y listas de materiales (BOM).
 * **Herramientas:** SolidWorks / AutoCAD.
 
-![Cabezal Girasolero](cabezal-girasolero.png)
+![Cabezal Girasolero](cabezal-girasolero.jpg)
 
 ---
 
